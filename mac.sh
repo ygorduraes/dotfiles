@@ -36,6 +36,12 @@ brew install macos-trash
 brew install visidata
 brew install zellij
 
+# Set up brew autoupdates
+brew tap domt4/autoupdate
+brew trust --command domt4/autoupdate/autoupdate
+brew install pinentry-mac
+brew autoupdate start 09:10 --upgrade --cleanup --immediate --sudo
+
 # Docker/Podman
 brew install kubectl
 brew install docker-credential-helper
