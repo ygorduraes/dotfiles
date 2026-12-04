@@ -7,7 +7,7 @@ brew upgrade
 # Essential tools
 brew install coreutils
 brew install wget
-brew install gnupg
+brew install gpg
 brew install neovim
 brew install stow
 brew install font-symbols-only-nerd-font

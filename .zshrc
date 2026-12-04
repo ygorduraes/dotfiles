@@ -8,6 +8,9 @@ fi
 # for zellij
 export PATH="/usr/local/bin:/opt/homebrew/bin:$PATH"
 
+# local bin
+export PATH="$HOME/.local/bin:$PATH"
+
 # Starship
 eval "$(starship init zsh)"
 
