@@ -17,6 +17,7 @@ Use this every time you're working on Next.js projects
 - Don't overengineer. Be as simple as possible (KISS), refactor most of the code to simplify it if necessary
 - Always run `pnpm lint` after making changes to see if everything is fine, and `pnpm format` to format the codebase with the code formatter
 - Never make changes on other repos other than the one you're working on, or to databases unless specifically told to
+- After developing, always run `pnpm store prune` to keep the shared store clean
 
 ## UI Components & Styling
 
