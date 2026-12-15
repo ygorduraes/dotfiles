@@ -50,5 +50,6 @@ keybind = super+shift+s=toggle_split_zoom
 keybind = shift+enter=text:\n
 keybind = global:cmd+option+t=toggle_quick_terminal
 # theme = dark:bamboo-multiplex,light:bamboo-light
-theme = dark:Gruvbox Dark,light:Gruvbox Light
+# theme = dark:Gruvbox Dark,light:Gruvbox Light
+theme = dark:Gruvbox Dark,light:GitHub
 command=/opt/homebrew/bin/zellij
