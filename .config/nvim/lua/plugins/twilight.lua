@@ -1,8 +1,8 @@
 return {
   "folke/twilight.nvim",
   opts = {
-    -- your configuration comes here
-    -- or leave it empty to use the default settings
-    -- refer to the configuration section below
+    -- Twilight assumes missing parsers throw, but Neovim 0.13 returns nil.
+    -- Use line-based dimming to avoid crashing ZenMode.
+    treesitter = false,
   },
 }
