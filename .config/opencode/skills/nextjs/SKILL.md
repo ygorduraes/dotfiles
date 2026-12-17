@@ -26,6 +26,10 @@ Use this every time you're working on Next.js projects
 - The command to add new components is like this `pnpm dlx shadcn@latest add button`. Check shadcn's MCP registry to find out the name of the component
 - Use Lucide for icons
 - Prefer using shadcn/ui Skeleton component when loading data instead of using texts or spinners
+- Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining
+- Every element must serve a clear user purpose: no slogans, decoration, nested cards, or repeated info
+- Show explanations only for abnormal states or required actions: put secondary details behind progressive disclosure
+- Stay consistent with existing screens: prefer removing or simplifying over adding, and don't redesign the whole page to change one part
 
 ## Component Architecture
 
